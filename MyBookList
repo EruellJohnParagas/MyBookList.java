@@ -11,7 +11,7 @@ public class MyBookList {
         Book book2 = new Book("The Power of Habit", "Charles Duhigg", 2012);
         Book book3 = new Book("Atomic Habits", "James Clear", 2018);
         Book book4 = new Book("Java Programming", "John Doe", 2020);
-        Book book5 = new Book("The Subtle Art of Not Giving a F*ck", "Mark Manson", 2016); // Favorite book
+        Book book5 = new Book("Diary of a Wimpy Kid", "Jeff Kinney", 2007); // Favorite book
 
 
         // 2.) Display the details of each book using the displayDetails method.
